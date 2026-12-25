@@ -22,7 +22,7 @@ public class FreeToGameConfig internal constructor() {
     public var transport: FreeToGameTransport? = null
 
     /** Sent with every request; `null` keeps the engine's own User-Agent. */
-    public var userAgent: String? = "freetogame-kotlin/1.0.0 (+https://github.com/halilozel1903/freetogame-kotlin)"
+    public var userAgent: String? = "freetogame-kotlin/1.1.0 (+https://github.com/halilozel1903/freetogame-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 30_000

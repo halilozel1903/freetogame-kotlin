@@ -103,7 +103,7 @@ object Repositories {
         FreeToGameClient {
             // Shares OkHttp with Coil.
             engine = OkHttp.create()
-            userAgent = "freetogame-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/freetogame-kotlin)"
+            userAgent = "freetogame-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/freetogame-kotlin)"
             // More retries for a busy CI network in screenshot scenes. A Cloudflare challenge is never retried.
             retries = if (scene != null) 4 else 2
         },
